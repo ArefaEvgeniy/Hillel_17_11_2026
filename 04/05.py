@@ -1,0 +1,13 @@
+a = (45,)
+b = (45, 6, -8, "Hello", [12, 34, (5, True)], 0)
+print(id(b))
+print(a)
+print(type(a))
+
+print(tuple([56, 778, 345]))
+c = list(b)
+print(c)
+print(b)
+b[4].append("World")
+print(b)
+print(id(b))
