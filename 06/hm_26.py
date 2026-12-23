@@ -10,3 +10,15 @@
 # "a-a" -> a
 # "s-H" -> stuvwxyzABCDEFGH
 # "a-A" -> abcdefghijklmnopqrstuvwxyzA
+
+import string
+
+ascii_str = string.ascii_letters
+user_letters = input("Enter a range of letters in the format 'a-z': ")
+
+if len(user_letters) != 3 or user_letters[1] != '-':
+    print("Invalid input format. Please enter letters in the format 'a-z'.")
+else:
+    first_letter_index = ascii_str.index(user_letters[0])
+    second_letter_index = ascii_str.index(user_letters[-1])
+    print(ascii_str[first_letter_index:(second_letter_index + 1)])
